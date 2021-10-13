@@ -80,7 +80,7 @@ $ pkg_add micro
 
 ## Makefile
 
-Makefile (可以查阅 [这里](https://github.com/zyedidia/micro/blob/master/Makefile) ) 试图让安装更简单。
+使用 Makefile (可以查阅 [这里](https://github.com/zyedidia/micro/blob/master/Makefile) ) 让安装更简单。
 
 下面是 Makefile 的概述和每个命令的作用：
 
